@@ -4,7 +4,6 @@ import com.akito_sekuna.lobby.api.ITreasureCooldownService;
 import com.akito_sekuna.lobby.commands.LobbyCommand;
 import com.akito_sekuna.lobby.commands.HubCommand;
 import com.akito_sekuna.lobby.commands.TreasureCommand;
-import com.akito_sekuna.lobby.listeners.DebugListener;
 import com.akito_sekuna.lobby.listeners.HeadClickListener;
 import com.akito_sekuna.lobby.managers.TreasureManager;
 import com.akito_sekuna.lobby.managers.TreasureClaimTracker;
@@ -142,9 +141,6 @@ public final class Main extends JavaPlugin implements AkitosAddon {
         Bukkit.getPluginManager().registerEvents(new HeadClickListener(this, treasureManager), this);
         Bukkit.getPluginManager().registerEvents(new WorldCentralListener(this), this);
         Bukkit.getPluginManager().registerEvents(new WorldCentralMenuListener(), this);
-
-        // 7. Register Debug
-        getServer().getPluginManager().registerEvents(new DebugListener(), this);
     }
 
     public TreasureManager getTreasureManager() {

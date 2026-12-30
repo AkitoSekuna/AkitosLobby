@@ -113,6 +113,7 @@ public class TreasureManager implements ITreasureCooldownService {
         int maxReward = plugin.getConfigManager().getRarityMaxReward(rarity);
         int reward = ThreadLocalRandom.current().nextInt(minReward, maxReward + 1);
 
+        plugin.getCoreAPI().getEconomy().give(player.getUniqueId(), reward);
         playerPdc.set(headCooldownKey, PersistentDataType.LONG, currentTime);
         plugin.getTreasureClaimTracker().record(rarity);
         player.sendMessage(Component.text("[Akitos] You found a " + rarity.toUpperCase()

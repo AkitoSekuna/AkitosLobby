@@ -69,6 +69,16 @@ public class TreasureCommand implements CommandExecutor {
             player.sendMessage(Component.text("[Akitos] Min and max reward must be whole numbers.").color(NamedTextColor.RED));
             return;
         }
+
+        if (minReward < 0 || maxReward < 0) {
+            player.sendMessage(Component.text("[Akitos] Min and max reward must not be negative.").color(NamedTextColor.RED));
+            return;
+        }
+        if (minReward > maxReward) {
+            player.sendMessage(Component.text("[Akitos] Min reward cannot be greater than max reward.").color(NamedTextColor.RED));
+            return;
+        }
+
         String textureUrl = args[4];
 
         boolean success = plugin.getConfigManager().setRarity(rarity, minReward, maxReward, textureUrl);
