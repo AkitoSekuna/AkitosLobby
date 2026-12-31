@@ -2,7 +2,6 @@ package com.akito_sekuna.lobby.managers;
 
 import com.akito_sekuna.lobby.Main;
 import com.akito_sekuna.lobby.api.ITreasureCooldownService;
-import io.papermc.paper.persistence.PersistentDataContainerView;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
 import org.bukkit.Bukkit;

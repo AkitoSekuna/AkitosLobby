@@ -143,10 +143,6 @@ public final class Main extends JavaPlugin implements AkitosAddon {
         Bukkit.getPluginManager().registerEvents(new WorldCentralMenuListener(), this);
     }
 
-    public TreasureManager getTreasureManager() {
-        return treasureManager;
-    }
-
     public ConfigManager getConfigManager() {
         return configManager;
     }
